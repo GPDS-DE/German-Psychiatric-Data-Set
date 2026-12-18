@@ -25,7 +25,9 @@ Participation: Interoperability Forum
 This Minimal Data Set (MDS) for psychiatric instruments includes PROMs, CROMs and Psychopathological Assessments. The MDS primarily covers the fields of psychiatry and questionnaire data.
 
 # Content of this repository
-**FHIR artifacts (JSON):** the profile `StructureDefinition-psych-befund-questionnaire.json` (PsychQuestionnaire, derived from the SDC Base Questionnaire, HL7 SDC 3.0.0), the Questionnaire instances of instruments that may be published, the ValueSets, example instances and `ImplementationGuide-psycho.json`. Instruments with licensing restrictions are provided as ValueSets only.
+**FHIR artifacts (JSON):** the profile `StructureDefinition-psych-befund-questionnaire.json` (PsychQuestionnaire, derived from the SDC Base Questionnaire, HL7 SDC 3.0.0), the Questionnaire instances of instruments that may be published, the ValueSets, example instances and `ImplementationGuide-psycho.json`. Instruments with licensing restrictions are provided as ValueSets only, and their wording is masked ("xxx") in the mapping tables. The KINDL questionnaires are included with the written permission of the copyright holders. Each Questionnaire states its source and rights holder in `Questionnaire.copyright`.
+
+**Figures:** `BDI Pessimism.png` shows the coding structure of a BDI-II item without the item wording. `HiTOP Hierarchy.png` is our own simplified diagram of the upper HiTOP levels, based on Kotov et al. (2017), J Abnorm Psychol 126(4):454–477, and www.hitop-system.org; it is not the official HiTOP figure.
 
 **Mapping tables:**
 - `Mapping_of_SNOMED_CT_ICF_and_ICD_to_PROMs_CROMs_07102026.xlsx`: current version (release 1.0.0). The first sheet lists all changes compared with the previous version.
@@ -38,7 +40,7 @@ This Minimal Data Set (MDS) for psychiatric instruments includes PROMs, CROMs an
 # License
 Own artifacts (profile, ValueSets, mappings, example instances, scripts and documentation) are licensed under CC BY 4.0 (see `LICENSE`).
 
-Third-party content is not covered by this license and remains subject to its own terms: SNOMED CT (SNOMED International; use requires an affiliate or national member licence), LOINC (Regenstrief Institute), ICD-10-GM (BfArM/WHO), ICD-11 and ICF (WHO), NCI Thesaurus (U.S. National Cancer Institute), and the wording, answer options and scoring rules of the psychiatric instruments (respective rights holders).
+Third-party content is not covered by this license and remains subject to its own terms: SNOMED CT (SNOMED International; use requires an affiliate or national member licence), LOINC (Regenstrief Institute), ICD-10-GM (BfArM/WHO), ICD-11 and ICF (WHO), NCI Thesaurus (U.S. National Cancer Institute), and the wording, answer options and scoring rules of the psychiatric instruments (respective rights holders). The PHQ-9 and PHQ-2 (© Pfizer Inc.) may be reproduced without permission; the KINDL (© U. Ravens-Sieberer & M. Bullinger) is reproduced with permission and may not be reused without the rights holders' permission.
 
 # Authors and Contacts 
 # Consulted Experts:

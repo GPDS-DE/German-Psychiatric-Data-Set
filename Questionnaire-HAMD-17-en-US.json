@@ -13,6 +13,7 @@
   "language": "en-US",
   "title": "Hamilton Depression Rating Scale (17-items)",
   "status": "draft",
+  "copyright": "Hamilton Depression Rating Scale (HAMD-17): Hamilton M. (1960). A rating scale for depression. J Neurol Neurosurg Psychiatry 23(1):56–62. https://doi.org/10.1136/jnnp.23.1.56. Item wording and scoring rules remain with the respective rights holders. Not covered by the CC BY 4.0 licence of this project.",
   "code": [
     {
       "code": "273503001",
@@ -69,7 +70,7 @@
                 "id": "ans0-HAMD-17-depression",
                 "system": "http://snomed.info/sct",
                 "code": "84387000",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Asymptomatic"
               },
               "extension": [
                 {
@@ -83,7 +84,7 @@
                 "id": "ans1-HAMD-17-depression",
                 "system": "http://snomed.info/sct",
                 "code": "162468002",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom mild"
               },
               "extension": [
                 {
@@ -97,7 +98,7 @@
                 "id": "ans2-HAMD-17-depression",
                 "system": "http://snomed.info/sct",
                 "code": "162469005",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom moderate"
               },
               "extension": [
                 {
@@ -111,7 +112,7 @@
                 "id": "ans3-HAMD-17-depression",
                 "system": "http://snomed.info/sct",
                 "code": "162470006",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom severe"
               },
               "extension": [
                 {
@@ -125,7 +126,7 @@
                 "id": "ans4-HAMD-17-depression",
                 "system": "http://snomed.info/sct",
                 "code": "162471005",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom very severe"
               },
               "extension": [
                 {
@@ -176,7 +177,7 @@
                 "id": "ans0-HAMD-17-shame",
                 "system": "http://snomed.info/sct",
                 "code": "84387000",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Asymptomatic"
               },
               "extension": [
                 {
@@ -190,7 +191,7 @@
                 "id": "ans1-HAMD-17-shame",
                 "system": "http://snomed.info/sct",
                 "code": "162468002",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom mild"
               },
               "extension": [
                 {
@@ -204,7 +205,7 @@
                 "id": "ans2-HAMD-17-shame",
                 "system": "http://snomed.info/sct",
                 "code": "162469005",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom moderate"
               },
               "extension": [
                 {
@@ -218,7 +219,7 @@
                 "id": "ans3-HAMD-17-shame",
                 "system": "http://snomed.info/sct",
                 "code": "162470006",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom severe"
               },
               "extension": [
                 {
@@ -232,7 +233,7 @@
                 "id": "ans4-HAMD-17-shame",
                 "system": "http://snomed.info/sct",
                 "code": "162471005",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom very severe"
               },
               "extension": [
                 {
@@ -273,7 +274,7 @@
                 "id": "ans0-HAMD-17-suicidality",
                 "system": "http://snomed.info/sct",
                 "code": "84387000",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Asymptomatic"
               },
               "extension": [
                 {
@@ -287,7 +288,7 @@
                 "id": "ans1-HAMD-17-suicidality",
                 "system": "http://snomed.info/sct",
                 "code": "162468002",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom mild"
               },
               "extension": [
                 {
@@ -301,7 +302,7 @@
                 "id": "ans2-HAMD-17-suicidality",
                 "system": "http://snomed.info/sct",
                 "code": "162469005",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom moderate"
               },
               "extension": [
                 {
@@ -315,7 +316,7 @@
                 "id": "ans3-HAMD-17-suicidality",
                 "system": "http://snomed.info/sct",
                 "code": "6471006",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Suicidal thoughts"
               },
               "extension": [
                 {
@@ -329,7 +330,7 @@
                 "id": "ans4-HAMD-17-suicidality",
                 "system": "http://snomed.info/sct",
                 "code": "161474000",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "History of attempted suicide"
               },
               "extension": [
                 {
@@ -373,7 +374,7 @@
                 "id": "repeat-ans0-HAMD-17-suicidality",
                 "system": "http://snomed.info/sct",
                 "code": "84387000",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Asymptomatic"
               },
               "extension": [
                 {
@@ -387,7 +388,7 @@
                 "id": "repeat-ans1-HAMD-17-suicidality",
                 "system": "http://snomed.info/sct",
                 "code": "162468002",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom mild"
               },
               "extension": [
                 {
@@ -401,7 +402,7 @@
                 "id": "repeat-ans2-HAMD-17-suicidality",
                 "system": "http://snomed.info/sct",
                 "code": "162469005",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom moderate"
               },
               "extension": [
                 {
@@ -415,7 +416,7 @@
                 "id": "repeat-ans3-HAMD-17-suicidality",
                 "system": "http://snomed.info/sct",
                 "code": "6471006",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Suicidal thoughts"
               },
               "extension": [
                 {
@@ -429,7 +430,7 @@
                 "id": "repeat-ans4-HAMD-17-suicidality",
                 "system": "http://snomed.info/sct",
                 "code": "161474000",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "History of attempted suicide"
               },
               "extension": [
                 {
@@ -476,7 +477,7 @@
                 "id": "ans0-HAMD-17-insomnia-early",
                 "system": "http://snomed.info/sct",
                 "code": "84387000",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Asymptomatic"
               },
               "extension": [
                 {
@@ -490,7 +491,7 @@
                 "id": "ans1-HAMD-17-insomnia-early",
                 "system": "http://snomed.info/sct",
                 "code": "162468002",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom mild"
               },
               "extension": [
                 {
@@ -504,7 +505,7 @@
                 "id": "ans3-HAMD-17-insomnia-early",
                 "system": "http://snomed.info/sct",
                 "code": "162470006",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom severe"
               },
               "extension": [
                 {
@@ -550,7 +551,7 @@
                 "id": "ans0-HAMD-17-insomnia-middle",
                 "system": "http://snomed.info/sct",
                 "code": "84387000",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Asymptomatic"
               },
               "extension": [
                 {
@@ -564,7 +565,7 @@
                 "id": "ans1-HAMD-17-insomnia-middle",
                 "system": "http://snomed.info/sct",
                 "code": "162468002",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom mild"
               },
               "extension": [
                 {
@@ -578,7 +579,7 @@
                 "id": "ans3-HAMD-17-insomnia-middle",
                 "system": "http://snomed.info/sct",
                 "code": "162470006",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom severe"
               },
               "extension": [
                 {
@@ -624,7 +625,7 @@
                 "id": "ans0-HAMD-17-insomnia-late",
                 "system": "http://snomed.info/sct",
                 "code": "84387000",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Asymptomatic"
               },
               "extension": [
                 {
@@ -638,7 +639,7 @@
                 "id": "ans1-HAMD-17-insomnia-late",
                 "system": "http://snomed.info/sct",
                 "code": "162468002",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom mild"
               },
               "extension": [
                 {
@@ -652,7 +653,7 @@
                 "id": "ans3-HAMD-17-insomnia-late",
                 "system": "http://snomed.info/sct",
                 "code": "162470006",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom severe"
               },
               "extension": [
                 {
@@ -703,7 +704,7 @@
                 "id": "ans0-HAMD-17-interest",
                 "system": "http://snomed.info/sct",
                 "code": "84387000",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Asymptomatic"
               },
               "extension": [
                 {
@@ -717,7 +718,7 @@
                 "id": "ans1-HAMD-17-interest",
                 "system": "http://snomed.info/sct",
                 "code": "162468002",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom mild"
               },
               "extension": [
                 {
@@ -731,7 +732,7 @@
                 "id": "ans2-HAMD-17-interest",
                 "system": "http://snomed.info/sct",
                 "code": "162469005",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom moderate"
               },
               "extension": [
                 {
@@ -745,7 +746,7 @@
                 "id": "ans3-HAMD-17-interest",
                 "system": "http://snomed.info/sct",
                 "code": "162470006",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom severe"
               },
               "extension": [
                 {
@@ -759,7 +760,7 @@
                 "id": "ans4-HAMD-17-interest",
                 "system": "http://snomed.info/sct",
                 "code": "162471005",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom very severe"
               },
               "extension": [
                 {
@@ -805,7 +806,7 @@
                 "id": "ans0-HAMD-17-slow",
                 "system": "http://snomed.info/sct",
                 "code": "84387000",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Asymptomatic"
               },
               "extension": [
                 {
@@ -819,7 +820,7 @@
                 "id": "ans1-HAMD-17-slow",
                 "system": "http://snomed.info/sct",
                 "code": "162468002",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom mild"
               },
               "extension": [
                 {
@@ -833,7 +834,7 @@
                 "id": "ans2-HAMD-17-slow",
                 "system": "http://snomed.info/sct",
                 "code": "162469005",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom moderate"
               },
               "extension": [
                 {
@@ -847,7 +848,7 @@
                 "id": "ans3-HAMD-17-slow",
                 "system": "http://snomed.info/sct",
                 "code": "162470006",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom severe"
               },
               "extension": [
                 {
@@ -861,7 +862,7 @@
                 "id": "ans4-HAMD-17-slow",
                 "system": "http://snomed.info/sct",
                 "code": "162471005",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom very severe"
               },
               "extension": [
                 {
@@ -907,7 +908,7 @@
                 "id": "ans0-HAMD-17-agitation",
                 "system": "http://snomed.info/sct",
                 "code": "84387000",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Asymptomatic"
               },
               "extension": [
                 {
@@ -921,7 +922,7 @@
                 "id": "ans1-HAMD-17-agitation",
                 "system": "http://snomed.info/sct",
                 "code": "162468002",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom mild"
               },
               "extension": [
                 {
@@ -935,7 +936,7 @@
                 "id": "ans2-HAMD-17-agitation",
                 "system": "http://snomed.info/sct",
                 "code": "162469005",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom moderate"
               },
               "extension": [
                 {
@@ -949,7 +950,7 @@
                 "id": "ans3-HAMD-17-agitation",
                 "system": "http://snomed.info/sct",
                 "code": "162470006",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom severe"
               },
               "extension": [
                 {
@@ -963,7 +964,7 @@
                 "id": "ans4-HAMD-17-agitation",
                 "system": "http://snomed.info/sct",
                 "code": "162471005",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom very severe"
               },
               "extension": [
                 {
@@ -1014,7 +1015,7 @@
                 "id": "ans0-HAMD-17-cognitive-anxiety",
                 "system": "http://snomed.info/sct",
                 "code": "84387000",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Asymptomatic"
               },
               "extension": [
                 {
@@ -1028,7 +1029,7 @@
                 "id": "ans1-HAMD-17-cognitive-anxiety",
                 "system": "http://snomed.info/sct",
                 "code": "162468002",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom mild"
               },
               "extension": [
                 {
@@ -1042,7 +1043,7 @@
                 "id": "ans2-HAMD-17-cognitive-anxiety",
                 "system": "http://snomed.info/sct",
                 "code": "162469005",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom moderate"
               },
               "extension": [
                 {
@@ -1056,7 +1057,7 @@
                 "id": "ans3-HAMD-17-cognitive-anxiety",
                 "system": "http://snomed.info/sct",
                 "code": "162470006",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom severe"
               },
               "extension": [
                 {
@@ -1070,7 +1071,7 @@
                 "id": "ans4-HAMD-17-cognitive-anxiety",
                 "system": "http://snomed.info/sct",
                 "code": "162471005",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom very severe"
               },
               "extension": [
                 {
@@ -1190,7 +1191,7 @@
                 "id": "ans0-HAMD-17-somatic-anxiety",
                 "system": "http://snomed.info/sct",
                 "code": "84387000",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Asymptomatic"
               },
               "extension": [
                 {
@@ -1204,7 +1205,7 @@
                 "id": "ans1-HAMD-17-somatic-anxiety",
                 "system": "http://snomed.info/sct",
                 "code": "162468002",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom mild"
               },
               "extension": [
                 {
@@ -1218,7 +1219,7 @@
                 "id": "ans2-HAMD-17-somatic-anxiety",
                 "system": "http://snomed.info/sct",
                 "code": "162469005",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom moderate"
               },
               "extension": [
                 {
@@ -1232,7 +1233,7 @@
                 "id": "ans3-HAMD-17-somatic-anxiety",
                 "system": "http://snomed.info/sct",
                 "code": "162470006",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom severe"
               },
               "extension": [
                 {
@@ -1246,7 +1247,7 @@
                 "id": "ans4-HAMD-17-somatic-anxiety",
                 "system": "http://snomed.info/sct",
                 "code": "162471005",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom very severe"
               },
               "extension": [
                 {
@@ -1293,7 +1294,7 @@
                 "id": "ans0-HAMD-17-somatic-g",
                 "system": "http://snomed.info/sct",
                 "code": "84387000",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Asymptomatic"
               },
               "extension": [
                 {
@@ -1307,7 +1308,7 @@
                 "id": "ans1-HAMD-17-somatic-g",
                 "system": "http://snomed.info/sct",
                 "code": "162468002",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom mild"
               },
               "extension": [
                 {
@@ -1321,7 +1322,7 @@
                 "id": "ans3-HAMD-17-somatic-g",
                 "system": "http://snomed.info/sct",
                 "code": "162470006",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom severe"
               },
               "extension": [
                 {
@@ -1372,7 +1373,7 @@
                 "id": "ans0-HAMD-17-energy-level",
                 "system": "http://snomed.info/sct",
                 "code": "84387000",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Asymptomatic"
               },
               "extension": [
                 {
@@ -1386,7 +1387,7 @@
                 "id": "ans1-HAMD-17-energy-level",
                 "system": "http://snomed.info/sct",
                 "code": "161874006",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Heavy feeling"
               },
               "extension": [
                 {
@@ -1400,7 +1401,7 @@
                 "id": "ans2-HAMD-17-energy-level",
                 "system": "http://snomed.info/sct",
                 "code": "161874006",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Heavy feeling"
               },
               "extension": [
                 {
@@ -1454,7 +1455,7 @@
                 "id": "repeat-ans0-HAMD-17-energy-level",
                 "system": "http://snomed.info/sct",
                 "code": "84387000",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Asymptomatic"
               },
               "extension": [
                 {
@@ -1468,7 +1469,7 @@
                 "id": "repeat-ans1-HAMD-17-energy-level",
                 "system": "http://snomed.info/sct",
                 "code": "161874006",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Heavy feeling"
               },
               "extension": [
                 {
@@ -1482,7 +1483,7 @@
                 "id": "repeat-ans2-HAMD-17-energy-level",
                 "system": "http://snomed.info/sct",
                 "code": "161874006",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Heavy feeling"
               },
               "extension": [
                 {
@@ -1528,7 +1529,7 @@
                 "id": "ans0-HAMD-17-genital",
                 "system": "http://snomed.info/sct",
                 "code": "84387000",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Asymptomatic"
               },
               "extension": [
                 {
@@ -1542,7 +1543,7 @@
                 "id": "ans1-HAMD-17-genital",
                 "system": "http://snomed.info/sct",
                 "code": "162468002",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom mild"
               },
               "extension": [
                 {
@@ -1556,7 +1557,7 @@
                 "id": "ans3-HAMD-17-genital",
                 "system": "http://snomed.info/sct",
                 "code": "162470006",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom severe"
               },
               "extension": [
                 {
@@ -1602,7 +1603,7 @@
                 "id": "ans0-HAMD-17-hypochondria",
                 "system": "http://snomed.info/sct",
                 "code": "84387000",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Asymptomatic"
               },
               "extension": [
                 {
@@ -1616,7 +1617,7 @@
                 "id": "ans1-HAMD-17-hypochondria",
                 "system": "http://snomed.info/sct",
                 "code": "162468002",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom mild"
               },
               "extension": [
                 {
@@ -1630,7 +1631,7 @@
                 "id": "ans2-HAMD-17-hypochondria",
                 "system": "http://snomed.info/sct",
                 "code": "162469005",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom moderate"
               },
               "extension": [
                 {
@@ -1644,7 +1645,7 @@
                 "id": "ans3-HAMD-17-hypochondria",
                 "system": "http://snomed.info/sct",
                 "code": "162470006",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom severe"
               },
               "extension": [
                 {
@@ -1658,7 +1659,7 @@
                 "id": "ans4-HAMD-17-hypochondria",
                 "system": "http://snomed.info/sct",
                 "code": "162471005",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom very severe"
               },
               "extension": [
                 {
@@ -1710,7 +1711,7 @@
                 "id": "ans0-HAMD-17-weight-loss-a",
                 "system": "http://snomed.info/sct",
                 "code": "84387000",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Asymptomatic"
               },
               "extension": [
                 {
@@ -1724,7 +1725,7 @@
                 "id": "ans1-HAMD-17-weight-loss-a",
                 "system": "http://snomed.info/sct",
                 "code": "162468002",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom mild"
               },
               "extension": [
                 {
@@ -1738,7 +1739,7 @@
                 "id": "ans2-HAMD-17-weight-loss-a",
                 "system": "http://snomed.info/sct",
                 "code": "162470006",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom severe"
               },
               "extension": [
                 {
@@ -1752,7 +1753,7 @@
                 "id": "ans3-HAMD-17-weight-loss-a",
                 "system": "http://snomed.info/sct",
                 "code": "261665006",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Unknown"
               },
               "extension": [
                 {
@@ -1796,7 +1797,7 @@
                 "id": "ans0-HAMD-17-weight-loss-b",
                 "system": "http://snomed.info/sct",
                 "code": "84387000",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Asymptomatic"
               },
               "extension": [
                 {
@@ -1810,7 +1811,7 @@
                 "id": "ans1-HAMD-17-weight-loss-b",
                 "system": "http://snomed.info/sct",
                 "code": "162468002",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom mild"
               },
               "extension": [
                 {
@@ -1824,7 +1825,7 @@
                 "id": "ans2-HAMD-17-weight-loss-b",
                 "system": "http://snomed.info/sct",
                 "code": "162470006",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom severe"
               },
               "extension": [
                 {
@@ -1838,7 +1839,7 @@
                 "id": "ans3-HAMD-17-weight-loss-b",
                 "system": "http://snomed.info/sct",
                 "code": "261665006",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Unknown"
               },
               "extension": [
                 {
@@ -1884,7 +1885,7 @@
                 "id": "ans0-HAMD-17-insight",
                 "system": "http://snomed.info/sct",
                 "code": "84387000",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Asymptomatic"
               },
               "extension": [
                 {
@@ -1898,7 +1899,7 @@
                 "id": "ans1-HAMD-17-insight",
                 "system": "http://snomed.info/sct",
                 "code": "162468002",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom mild"
               },
               "extension": [
                 {
@@ -1912,7 +1913,7 @@
                 "id": "ans2-HAMD-17-insight",
                 "system": "http://snomed.info/sct",
                 "code": "162470006",
-                "display": "HAMILTON M. (1960). A rating scale for depression. Journal of neurology, neurosurgery, and psychiatry, 23(1), 56–62. https://doi.org/10.1136/jnnp.23.1.56"
+                "display": "Symptom severe"
               },
               "extension": [
                 {

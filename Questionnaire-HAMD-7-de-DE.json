@@ -13,6 +13,7 @@
   "language": "de-DE",
   "title": "Hamilton Depression Rating Scale (7-item Kurzform)",
   "status": "draft",
+  "copyright": "HAMD-7: McIntyre RS et al. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ 173(11):1327–1334. https://doi.org/10.1503/cmaj.050786. Itemwortlaut, deutsche Übersetzung und Auswertungsregeln verbleiben bei den jeweiligen Rechteinhabern. Nicht von der CC-BY-4.0-Lizenz dieses Projekts erfasst.",
   "code": [
     {
       "code": "273503001",
@@ -35,7 +36,6 @@
         {
           "linkId": "q1-HAMD-7-depression",
           "type": "choice",
-          "text": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786",
           "code": [
             {
               "code": "405049007",
@@ -65,7 +65,7 @@
                 "id": "ans0-HAMD-7-depression",
                 "system": "http://snomed.info/sct",
                 "code": "84387000",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Asymptomatic"
               },
               "extension": [
                 {
@@ -79,7 +79,7 @@
                 "id": "ans1-HAMD-7-depression",
                 "system": "http://snomed.info/sct",
                 "code": "162468002",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Symptom mild"
               },
               "extension": [
                 {
@@ -93,7 +93,7 @@
                 "id": "ans2-HAMD-7-depression",
                 "system": "http://snomed.info/sct",
                 "code": "162469005",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Symptom moderate"
               },
               "extension": [
                 {
@@ -107,7 +107,7 @@
                 "id": "ans3-HAMD-7-depression",
                 "system": "http://snomed.info/sct",
                 "code": "162470006",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Symptom severe"
               },
               "extension": [
                 {
@@ -121,7 +121,7 @@
                 "id": "ans4-HAMD-7-depression",
                 "system": "http://snomed.info/sct",
                 "code": "162471005",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Symptom very severe"
               },
               "extension": [
                 {
@@ -143,7 +143,6 @@
         {
           "linkId": "q2-HAMD-7-shame",
           "type": "choice",
-          "text": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786",
           "code": [
             {
               "code": "7571003",
@@ -173,7 +172,7 @@
                 "id": "ans0-HAMD-7-shame",
                 "system": "http://snomed.info/sct",
                 "code": "84387000",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Asymptomatic"
               },
               "extension": [
                 {
@@ -187,7 +186,7 @@
                 "id": "ans1-HAMD-7-shame",
                 "system": "http://snomed.info/sct",
                 "code": "162468002",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Symptom mild"
               },
               "extension": [
                 {
@@ -201,7 +200,7 @@
                 "id": "ans2-HAMD-7-shame",
                 "system": "http://snomed.info/sct",
                 "code": "162469005",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Symptom moderate"
               },
               "extension": [
                 {
@@ -215,7 +214,7 @@
                 "id": "ans3-HAMD-7-shame",
                 "system": "http://snomed.info/sct",
                 "code": "162470006",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Symptom severe"
               },
               "extension": [
                 {
@@ -229,7 +228,7 @@
                 "id": "ans4-HAMD-7-shame",
                 "system": "http://snomed.info/sct",
                 "code": "162471005",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Symptom very severe"
               },
               "extension": [
                 {
@@ -251,7 +250,6 @@
         {
           "type": "choice",
           "linkId": "q3-HAMD-7-interest",
-          "text": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786",
           "code": [
             {
               "code": "247752005",
@@ -280,7 +278,7 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "84387000",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Asymptomatic"
               },
               "extension": [
                 {
@@ -293,7 +291,7 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "162468002",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Symptom mild"
               },
               "extension": [
                 {
@@ -306,7 +304,7 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "162469005",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Symptom moderate"
               },
               "extension": [
                 {
@@ -319,7 +317,7 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "162470006",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Symptom severe"
               },
               "extension": [
                 {
@@ -332,7 +330,7 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "162471005",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Symptom very severe"
               },
               "extension": [
                 {
@@ -376,14 +374,13 @@
           ],
           "linkId": "q4-HAMD-7-cognitive-anxiety",
           "type": "choice",
-          "text": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786",
           "required": true,
           "answerOption": [
             {
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "84387000",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Asymptomatic"
               },
               "extension": [
                 {
@@ -396,7 +393,7 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "162468002",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Symptom mild"
               },
               "extension": [
                 {
@@ -409,7 +406,7 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "162469005",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Symptom moderate"
               },
               "extension": [
                 {
@@ -422,7 +419,7 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "162470006",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Symptom severe"
               },
               "extension": [
                 {
@@ -435,7 +432,7 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "162471005",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Symptom very severe"
               },
               "extension": [
                 {
@@ -548,14 +545,13 @@
           ],
           "linkId": "q5-HAMD-7-somatic-anxiety",
           "type": "choice",
-          "text": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786",
           "required": true,
           "answerOption": [
             {
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "84387000",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Asymptomatic"
               },
               "extension": [
                 {
@@ -568,7 +564,7 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "162468002",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Symptom mild"
               },
               "extension": [
                 {
@@ -581,7 +577,7 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "162469005",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Symptom moderate"
               },
               "extension": [
                 {
@@ -594,7 +590,7 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "162470006",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Symptom severe"
               },
               "extension": [
                 {
@@ -607,7 +603,7 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "162471005",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Symptom very severe"
               },
               "extension": [
                 {
@@ -630,7 +626,6 @@
         {
           "type": "choice",
           "linkId": "q6-HAMD-7-energy-level",
-          "text": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786",
           "code": [
             {
               "code": "440398005",
@@ -659,7 +654,7 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "84387000",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Asymptomatic"
               },
               "extension": [
                 {
@@ -672,7 +667,7 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "161874006",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Heavy feeling"
               },
               "extension": [
                 {
@@ -685,7 +680,7 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "161874006",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Heavy feeling"
               },
               "extension": [
                 {
@@ -701,7 +696,6 @@
     {
       "linkId": "repeat-question1",
       "type": "choice",
-      "text": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786",
       "enableWhen": [
         {
           "question": "q6-HAMD-7-energy-level",
@@ -740,7 +734,7 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "84387000",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Asymptomatic"
               },
               "extension": [
                 {
@@ -753,7 +747,7 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "161874006",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Heavy feeling"
               },
               "extension": [
                 {
@@ -766,7 +760,7 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "161874006",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Heavy feeling"
               },
               "extension": [
                 {
@@ -788,7 +782,6 @@
         {
           "type": "choice",
           "linkId": "q7-HAMD-7-suicidality",
-          "text": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786",
           "code": [
             {
               "code": "3161000175102",
@@ -807,7 +800,7 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "84387000",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Asymptomatic"
               },
               "extension": [
                 {
@@ -820,7 +813,7 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "162468002",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Symptom mild"
               },
               "extension": [
                 {
@@ -833,7 +826,7 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "162469005",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Symptom moderate"
               },
               "extension": [
                 {
@@ -846,7 +839,7 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "6471006",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Suicidal thoughts"
               },
               "extension": [
                 {
@@ -859,7 +852,7 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "161474000",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "History of attempted suicide"
               },
               "extension": [
                 {
@@ -875,7 +868,6 @@
     {
       "linkId": "repeat-question2",
       "type": "choice",
-      "text": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786",
       "enableWhen": [
         {
           "question": "q7-HAMD-7-suicidality",
@@ -890,7 +882,6 @@
         {
           "type": "choice",
           "linkId": "qrepeat-question2",
-          "text": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786",
           "code": [
             {
               "code": "3161000175102",
@@ -904,7 +895,7 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "84387000",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Asymptomatic"
               },
               "extension": [
                 {
@@ -917,7 +908,7 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "162468002",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Symptom mild"
               },
               "extension": [
                 {
@@ -930,7 +921,7 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "162469005",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Symptom moderate"
               },
               "extension": [
                 {
@@ -943,7 +934,7 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "6471006",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "Suicidal thoughts"
               },
               "extension": [
                 {
@@ -956,7 +947,7 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "161474000",
-                "display": "McIntyre, R. S., Konarski, J. Z., Mancini, D. A., Fulton, K. A., Parikh, S. V., Grigoriadis, S., Grupp, L. A., Bakish, D., Filteau, M. J., Gorman, C., Nemeroff, C. B., & Kennedy, S. H. (2005). Measuring the severity of depression and remission in primary care: validation of the HAMD-7 scale. CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne, 173(11), 1327–1334. https://doi.org/10.1503/cmaj.050786"
+                "display": "History of attempted suicide"
               },
               "extension": [
                 {

@@ -13,6 +13,7 @@
   "language": "en-US",
   "title": "Patient Health Questionnaire - 9-Items",
   "status": "draft",
+  "copyright": "Patient Health Questionnaire (PHQ) © Pfizer Inc. Developed by Drs. Robert L. Spitzer, Janet B. W. Williams, Kurt Kroenke and colleagues, with an educational grant from Pfizer Inc. No permission required to reproduce, translate, display or distribute. Not covered by the CC BY 4.0 licence of this project.",
   "code": [
     {
       "code": "44249-1",

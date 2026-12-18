@@ -13,6 +13,7 @@
   "language": "de-DE",
   "title": "Patient Health Questionnaire - 9-Item Short-form",
   "status": "draft",
+  "copyright": "Patient Health Questionnaire (PHQ) © Pfizer Inc., entwickelt von R. L. Spitzer, J. B. W. Williams, K. Kroenke und Kolleg:innen. Deutsche Version (PHQ-D): Löwe B, Spitzer RL, Zipfel S, Herzog W (2002). Reproduktion, Übersetzung, Anzeige und Weitergabe ohne Genehmigung gestattet. Nicht von der CC-BY-4.0-Lizenz dieses Projekts erfasst.",
   "code": [
     {
       "code": "44249-1",
